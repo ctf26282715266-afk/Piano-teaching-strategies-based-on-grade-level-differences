@@ -1,0 +1,255 @@
+================================================================================
+SURVEY INSTRUMENT — FULL QUESTIONNAIRE (English Version)
+Study: Influence Mechanism of Piano Teaching Strategies on Students' Learning
+       Outcomes and Cultural Participation Based on Different Educational Stages
+================================================================================
+Translation Method: Forward–backward translation by bilingual researchers;
+  reviewed by two native English-speaking piano education experts.
+  Original language: Chinese (Mandarin).
+  All items presented in Chinese to participants; English version provided here
+  for international peer review purposes.
+================================================================================
+
+PARTICIPANT INFORMATION AND INFORMED CONSENT
+--------------------------------------------------------------------------------
+Dear participant,
+
+This questionnaire is part of a research study investigating how piano teaching
+methods relate to students' musical learning and cultural engagement. There are
+no right or wrong answers — please respond based on your genuine personal
+experience.
+
+Your participation is entirely voluntary. Your responses are strictly anonymous
+and will be used solely for academic research purposes. The survey takes
+approximately 15–20 minutes to complete.
+
+By proceeding, you confirm that you are (or have been) a piano learner and that
+you consent to participate.
+
+If you have questions, please contact the research team at:
+[Research team contact — withheld for blind review]
+
+Thank you sincerely for your time and contribution.
+
+================================================================================
+PART I. BACKGROUND INFORMATION
+================================================================================
+
+Please select the option that best describes you.
+
+Q1. What is your current educational level?
+    □ 1. Primary school (Grades 1–6)
+    □ 2. Junior high school (Grades 7–9)
+    □ 3. Senior high school (Grades 10–12)
+    □ 4. University / College (Undergraduate or above)
+
+Q2. What is your gender?
+    □ 1. Male
+    □ 2. Female
+    □ 3. Prefer not to say
+
+Q3. How many years have you been receiving formal piano instruction in total?
+    □ 1. Less than 3 years
+    □ 2. 3 to 6 years
+    □ 3. More than 6 years
+
+Q4. On average, how many hours do you spend practicing piano each week (including
+    both lessons and independent practice)?
+    □ 1. Less than 3 hours per week
+    □ 2. 3 to 7 hours per week
+    □ 3. More than 7 hours per week
+
+================================================================================
+PART II. PIANO TEACHING STRATEGY PERCEPTION SCALE
+================================================================================
+[Self-developed scale; dimensional structure informed by Arifin et al. (2024)
+and Barrett et al. (2020); adapted for the Chinese piano teaching context]
+
+Instructions: The following statements describe teaching practices in piano
+lessons. Please rate how accurately each statement describes your piano teacher's
+typical teaching approach.
+
+    1 = Does not apply at all
+    2 = Rarely applies
+    3 = Somewhat applies
+    4 = Mostly applies
+    5 = Fully applies
+
+--- DIMENSION 1: Technical Proficiency Orientation ---
+
+T1. My teacher spends considerable time correcting my fingering, hand shape,
+    and key-touch posture.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+T2. Playing every note and rhythm on the score accurately is the most basic
+    requirement in my lessons.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+T3. We typically address technical difficulties through extensive, repetitive
+    slow-practice and segmented exercises.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+T4. My teacher evaluates my progress primarily by whether I can perform required
+    grade-exam pieces or classical repertoire completely and fluently.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+--- DIMENSION 2: Musical Literacy Orientation ---
+
+L1. Before introducing a new piece, my teacher explains the composer's
+    biography, compositional context, and the stylistic genre of the work.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+L2. My teacher guides me in analyzing the formal structure (e.g., sonata form,
+    rondo form) and harmonic progression of musical works.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+L3. We frequently discuss how variations in timbre, dynamic contrast, and phrase
+    shaping can convey musical emotion.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+L4. My teacher asks me to listen to recordings by different performers and
+    compare their interpretive approaches.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+--- DIMENSION 3: Interest and Creativity Orientation ---
+
+C1. My teacher supports and encourages me to learn pieces I personally enjoy,
+    such as popular songs, film soundtracks, or contemporary works.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+C2. Lessons include improvisation exercises or musical variation tasks based on
+    a given theme.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+C3. I have opportunities to participate in piano-and-instrument ensemble and
+    accompaniment activities.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+C4. My teacher regularly encourages me to connect the music I play with my own
+    emotional experiences or imagined narratives.
+    □ 1   □ 2   □ 3   □ 4   □ 5
+
+================================================================================
+PART III. LEARNING OUTCOMES SCALE
+================================================================================
+[Adapted from Asmus (2021) and Shi et al. (2020); revised for piano learning
+context; two dimensions: Cognitive Skill Efficacy and Affective Efficacy]
+
+Instructions: The following statements describe your experiences and feelings
+resulting from your piano learning. Please indicate how much you agree with each
+statement.
+
+    1 = Completely disagree
+    2 = Mostly disagree
+    3 = Neutral / Uncertain
+    4 = Mostly agree
+    5 = Completely agree
+
+--- SUB-DIMENSION 1: Cognitive Skill Efficacy ---
+
+LO_CS1. I am confident in my ability to accurately perform pieces at my current
+        level of study.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+LO_CS2. I have mastered the technical and musical knowledge required for my
+        current stage of piano learning.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+LO_CS3. When I encounter a new piece, I am able to analyze its structure and
+        identify effective practice strategies.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+--- SUB-DIMENSION 2: Affective Efficacy ---
+
+LO_AE1. Studying piano brings me a sense of pleasure and aesthetic satisfaction.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+LO_AE2. I feel that the process of learning piano has deepened my love of and
+        appreciation for music.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+LO_AE3. I believe that what I have learned in piano lessons is meaningful and
+        valuable beyond the practice room.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+LO_AE4. My confidence in my musical abilities motivates me to engage with music
+        more broadly in daily life.
+        □ 1   □ 2   □ 3   □ 4   □ 5
+
+================================================================================
+PART IV. CULTURAL PARTICIPATION BEHAVIOR SCALE
+================================================================================
+[Adapted from the Arts Participation Module of the General Social Survey (GSS;
+Bone et al., 2021); items re-contextualized for music-related behaviors of
+Chinese piano learners; three dimensions: Consumer, On-site, and Creative
+Participation]
+
+Instructions: The following items ask about your music-related cultural
+activities. Please indicate how frequently you engaged in each activity during
+the past year (the past 12 months).
+
+    1 = Never
+    2 = Rarely (1–2 times per year)
+    3 = Sometimes (3–5 times per year)
+    4 = Often (6–11 times per year)
+    5 = Very Frequently (once a month or more)
+
+--- SUB-DIMENSION 1: Consumer Participation ---
+
+CP1. In the past year, how often have you purchased physical music albums,
+     digital music downloads, or sheet music?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+CP2. In the past year, how often have you subscribed to paid online music
+     streaming platforms specifically to listen to classical or piano music?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+CP3. In the past year, how often have you purchased tickets to attend classical
+     music concerts or piano recitals?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+--- SUB-DIMENSION 2: On-site Participation ---
+
+CP4. In the past year, how often have you attended live classical music concerts,
+     music festivals, or piano performances in person?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+CP5. In the past year, how often have you visited music museums, exhibition
+     halls, or cultural institutions featuring music-related content?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+CP6. In the past year, how often have you participated in music appreciation
+     courses, workshops, or lectures?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+--- SUB-DIMENSION 3: Creative Participation ---
+
+CP7. In the past year, how often have you actively shared your own musical
+     performances (e.g., audio recordings or video clips) online or offline?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+CP8. In the past year, how often have you engaged in simple improvisation or
+     personal composition activities outside of formal lessons?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+CP9. In the past year, how often have you participated in chamber music,
+     informal performance, or collaborative musical activities with peers?
+     □ 1   □ 2   □ 3   □ 4   □ 5
+
+================================================================================
+ATTENTION-CHECK ITEMS
+(Embedded in questionnaire at random positions; NOT included in analyses)
+================================================================================
+
+ACQ1. This item is included to verify the quality of your responses. Please
+      select option "3" (Neutral / Uncertain) for this question.
+      □ 1   □ 2   □ 3   □ 4   □ 5
+
+ACQ2. For data quality assurance purposes, please select "Mostly agree" (option 4)
+      for this question.
+      □ 1   □ 2   □ 3   □ 4   □ 5
+
+================================================================================
+END OF QUESTIONNAIRE
+Thank you sincerely for completing this survey.
+================================================================================

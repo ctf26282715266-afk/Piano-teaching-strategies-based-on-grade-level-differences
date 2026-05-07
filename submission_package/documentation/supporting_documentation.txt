@@ -1,0 +1,221 @@
+================================================================================
+SUPPORTING DOCUMENTATION AND METHODOLOGY VERIFICATION GUIDE
+Study: Influence Mechanism of Piano Teaching Strategies on Students' Learning
+       Outcomes and Cultural Participation Based on Different Educational Stages
+================================================================================
+
+This document provides editors and peer reviewers with a comprehensive guide to
+verifying the study's methodology, instruments, and analytical procedures. It
+cross-references all claims in the manuscript with the corresponding files
+included in this supplementary package.
+
+================================================================================
+PART 1: PACKAGE CONTENTS OVERVIEW
+================================================================================
+
+Folder                   | File                             | Description
+-------------------------|----------------------------------|-----------------------------
+data/                    | raw_data.csv                     | Item-level responses (N=423)
+data/                    | processed_data.csv               | Composite scores, dummy vars,
+                         |                                  | and centered predictors
+instruments/             | survey_questionnaire_EN.txt      | Full English questionnaire
+                         |                                  | (all 4 parts + attention checks)
+instruments/             | data_collection_protocol.txt     | Sampling, ethics, QC procedures
+variables/               | data_codebook.txt                | All variable definitions,
+                         |                                  | coding schemes, transformations
+analysis/                | analysis_script.R                | Full R analysis script
+analysis/                | statistical_formulae.txt         | All model equations and criteria
+documentation/           | supporting_documentation.txt     | This file
+
+================================================================================
+PART 2: SCALE SOURCES AND ADAPTATION JUSTIFICATIONS
+================================================================================
+
+--- 2.1 Piano Teaching Strategy Perception Scale (Self-developed, 12 items) ---
+
+Source basis:
+  - Arifin, A., Suryaningsih, S. S., & Arifudin, O. (2024). "Music Teaching
+    Practice Survey" — provided the conceptual framework for observable
+    behavioral dimensions of music teaching practice.
+  - Barrett, M. S., Zhukov, K., Brown, J. E., & Welch, G. F. (2020).
+    Classification framework of music teaching paradigms.
+  - Self-Determination Theory (Deci & Ryan) — guided the tripartite
+    categorization into intrinsic (interest/creativity), competence-building
+    (literacy immersion), and external-standard (skill proficiency) approaches.
+
+Development process:
+  Step 1: 15 initial items generated via literature review
+  Step 2: Expert panel review (N=8) — items with I-CVI < 0.78 excluded → 12 retained
+  Step 3: Pre-test (N=120) — item analysis (CR, r_it) confirmed 12 items
+  Step 4: Pre-test EFA — 3-factor structure confirmed, 84.17% variance explained
+  Step 5: Formal survey CFA — 5-factor model confirmed acceptable fit
+
+Justification for 3 dimensions:
+  These three dimensions represent theoretically distinct, empirically separable
+  teaching foci that reflect different motivational orientations (external norm,
+  competence/aesthetic, and intrinsic interest). EFA cross-loadings all < 0.30;
+  inter-factor correlations range 0.18–0.42, confirming moderate relatedness
+  without collapsing into a single dimension.
+
+--- 2.2 Learning Outcomes Scale (7 items, adapted) ---
+
+Source basis:
+  - Asmus, E. P. (2021). Music learning motivation and self-efficacy scale —
+    provided items for motivational and efficacy components.
+  - Shi, Y., Ma, Y., MacLeod, J., & Yang, H. H. (2020). Cognitive learning
+    outcomes scale — provided items for knowledge and skill components.
+
+Adaptation rationale:
+  Items were adapted to reflect the specific context of piano learning, replacing
+  generic "academic" efficacy language with music-performance-specific language.
+  The two-dimensional structure (Cognitive Skill Efficacy + Affective Efficacy)
+  was designed to capture both the "Can I do it?" (self-efficacy) and "Is it
+  meaningful?" (outcome expectancy) components posited by Social Cognitive Theory.
+
+Note: Modeling as a second-order latent variable in CFA is consistent with the
+  theoretical definition of learning outcomes as a multidimensional construct
+  integrating cognitive and affective components.
+
+--- 2.3 Cultural Participation Behavior Scale (9 items, adapted) ---
+
+Source basis:
+  - Bone, J. K., Bu, F., Fluharty, M. E., Paul, E., Sonke, J. K., & Fancourt,
+    D. (2021). Arts participation module of the General Social Survey (GSS).
+    Three dimensions: Consumer Participation, On-site Participation, Creative
+    Participation — maintained in adapted version.
+
+Adaptation process:
+  GSS items were specifically re-contextualized for Chinese piano learners:
+  - Broad items (e.g., "attended a classical music performance") were refined
+    to specific, culturally relevant behaviors (e.g., "attended classical music
+    concerts or piano recitals").
+  - Creative participation items were operationalized into concrete behaviors
+    directly relevant to piano learners (improvisation, sharing performances).
+  - All items reference a standardized 12-month recall window ("In the past year")
+    to minimize recall bias and improve behavioral specificity.
+
+Boundary condition:
+  This scale deliberately focuses on offline and hybrid music-related activities.
+  Digital-only cultural participation (e.g., streaming platforms, short-video
+  content creation, virtual concerts) is not systematically measured and
+  constitutes a defined scope limitation of the study.
+
+================================================================================
+PART 3: CROSS-REFERENCE — MANUSCRIPT CLAIMS TO FILE EVIDENCE
+================================================================================
+
+Manuscript Claim                       | Verification File / Location
+---------------------------------------|---------------------------------------
+N = 423 valid participants             | data/raw_data.csv (row count)
+                                       | instruments/data_collection_protocol.txt
+                                       | (Section 8: Exclusion Summary)
+
+Sampling: 5 provinces, 8 cities        | instruments/data_collection_protocol.txt
+                                       | (Section 3: Sampling Strategy)
+
+Educational stage distribution         | data/processed_data.csv (col: educational_stage)
+(25.5% / 27.2% / 24.1% / 23.2%)        | variables/data_codebook.txt (Section B)
+
+Gender distribution (43.7%M, 56.3%F)  | data/processed_data.csv (col: gender)
+
+Expert panel content validity          | variables/data_codebook.txt (Section C)
+(I-CVI 0.88–1.00; S-CVI/Ave = 0.95)   | analysis/statistical_formulae.txt (Sec. 5)
+
+Item analysis CR values (all >3.0)     | variables/data_codebook.txt (Section C)
+r_it values (0.62–0.85)               | instruments/survey_questionnaire_EN.txt
+
+EFA: 3 factors, 84.17% variance        | analysis/analysis_script.R (Section 5)
+                                       | analysis/statistical_formulae.txt (Sec. 3)
+
+Cronbach's α (0.82–0.93)              | analysis/analysis_script.R (Section 4)
+                                       | variables/data_codebook.txt
+
+CFA 5-factor model fit                 | analysis/analysis_script.R (Section 5a)
+(χ²/df=2.15, RMSEA=0.06,              | analysis/statistical_formulae.txt (Sec. 3)
+ CFI=0.95, TLI=0.94, SRMR=0.04)       |
+
+CFA single-factor model (poor fit)     | analysis/analysis_script.R (Section 5b)
+(χ²/df=8.73, RMSEA=0.16, CFI=0.62)    |
+
+Fornell-Larcker discriminant validity  | analysis/analysis_script.R (Section 5d)
+(√AVE > all inter-factor r values)     | analysis/statistical_formulae.txt (Sec. 3)
+
+HTMT < 0.85 (range 0.22–0.61)         | analysis/analysis_script.R (Section 5d)
+
+CLF path coefficient changes < 0.20,  | analysis/analysis_script.R (Section 5e)
+ΔCFI = 0.01                           |
+
+Hierarchical regression: β(INT)=0.41  | analysis/analysis_script.R (Section 6)
+β(LIT)=0.26, β(TECH)=ns (Model 2)    | analysis/statistical_formulae.txt (Sec. 1)
+
+Moderated mediation: PROCESS Model 58  | analysis/analysis_script.R (Section 7)
+(5000 bootstrap, 95% BCa CI)          | analysis/statistical_formulae.txt (Sec. 2)
+
+Conditional indirect effects           | analysis/analysis_script.R (Sections 7–8)
+(INT: 0.05 primary → 0.31 university) | analysis/statistical_formulae.txt (Sec. 2)
+
+IMM (Interest) = 0.07 [0.03, 0.12]   | analysis/analysis_script.R (Section 7)
+IMM (Literacy) = 0.05 [0.01, 0.10]   | analysis/statistical_formulae.txt (Eq. 7)
+IMM (Skill) = -0.03 [-0.06, -0.01]   |
+
+Robustness Check 1: Sub-dim DVs       | analysis/analysis_script.R (Section 9a)
+Robustness Check 2: No controls       | analysis/analysis_script.R (Section 9b)
+Robustness Check 3: Gender subgroups  | analysis/analysis_script.R (Section 9c)
+
+================================================================================
+PART 4: SOFTWARE AND COMPUTATIONAL ENVIRONMENT
+================================================================================
+
+Primary analysis software:
+  R (version 4.3.x or higher recommended)
+  Key packages:
+    psych      (version ≥ 2.3.0) — reliability analysis, descriptives, EFA
+    lavaan     (version ≥ 0.6-17) — confirmatory factor analysis (CFA)
+    semTools   (version ≥ 0.5-6) — AVE, CR, HTMT, reliability() function
+    car        (version ≥ 3.1.0) — VIF for multicollinearity diagnostics
+    lmtest     (version ≥ 0.9.40) — Breusch-Pagan heteroscedasticity test
+    ggplot2    (version ≥ 3.4.0) — visualization of moderating effects
+
+PROCESS macro:
+  Hayes, A. F. (2022). Introduction to Mediation, Moderation, and Conditional
+  Process Analysis (3rd ed.). Guilford Press.
+  PROCESS macro for R available at: https://processmacro.org
+  Model 58 used for all moderated mediation analyses.
+  Bootstrap: 5000 resamples; seed: 2025; 95% BCa confidence intervals.
+
+Survey platform:
+  Wenjuanxing (https://www.wjx.cn) — online survey administration platform
+  widely used in China; equivalent functionality to Qualtrics.
+
+Random seed: set.seed(2025) — used for all bootstrap procedures to ensure
+  exact reproducibility of confidence interval estimates.
+
+================================================================================
+PART 5: LIMITATIONS AND BOUNDARY CONDITIONS (Methodology Summary)
+================================================================================
+
+1. Cross-sectional design: All data collected at a single time point. Causal
+   directionality of proposed pathways is theoretically grounded but cannot be
+   definitively established. Longitudinal or experimental designs are needed
+   for stronger causal inference.
+
+2. Self-report data: All constructs (IV, M, DV) measured via student
+   self-report. Despite statistical controls (CLF method, single-factor model
+   comparison), common method bias cannot be entirely ruled out. Future work
+   should incorporate multi-source data (teacher ratings, objective records).
+
+3. Sampling: Convenience + snowball sampling across 5 provinces. Primarily
+   urban participants; rural and remote areas underrepresented. Generalizability
+   to the full national population should be interpreted with caution.
+
+4. Measurement scope: Cultural participation behavior scale focuses on offline
+   and hybrid activities. Digital-only participation (streaming, short-video)
+   is not measured and represents a defined boundary condition.
+
+5. Unmeasured confounders: Family cultural capital, teacher characteristics,
+   student goal orientation, and lesson format (individual vs. group) were
+   not controlled and may moderate the observed relationships.
+
+================================================================================
+END OF SUPPORTING DOCUMENTATION
+================================================================================

@@ -1,0 +1,213 @@
+================================================================================
+STATISTICAL FORMULAE AND MODEL SPECIFICATIONS
+Study: Influence Mechanism of Piano Teaching Strategies on Students' Learning
+       Outcomes and Cultural Participation Based on Different Educational Stages
+================================================================================
+
+1. HIERARCHICAL REGRESSION MODELS
+================================================================================
+
+Variables:
+  Y  = Cultural Participation Behavior (total composite score)
+  X  = Piano Teaching Strategy dimension (TECH, LIT, or INT)
+  M  = Learning Outcomes (composite score)
+  W  = Educational Stage (categorical: 1=Primary, 2=Junior, 3=Senior, 4=Univ.)
+
+  Control variables:
+    G  = Gender (dummy: Male=1, Female=0)
+    YP = Years of Piano Learning (ordinal, 1–3)
+    WP = Weekly Practice Time (ordinal, 1–3)
+
+  Dummy variables (Reference = Primary school):
+    D_J = 1 if Junior High, else 0
+    D_S = 1 if Senior High, else 0
+    D_U = 1 if University, else 0
+
+--- Model 1 (Baseline / Control Variables Only) ---
+
+  Y = β₀ + β₁(G) + β₂(YP) + β₃(WP) + ε                               [Eq. 1]
+
+--- Model 2 (Main Effect — Adding Teaching Strategy Dimensions) ---
+
+  Y = β₀ + β₁(G) + β₂(YP) + β₃(WP) +
+      β₄(TECH) + β₅(LIT) + β₆(INT) + ε                                [Eq. 2]
+
+  Interpretation:
+    β₄: Effect of Technical Proficiency Orientation on Y (controlling others)
+    β₅: Effect of Musical Literacy Orientation on Y
+    β₆: Effect of Interest & Creativity Orientation on Y
+
+--- Model 3 (Mediation Check — Adding Learning Outcomes) ---
+
+  Y = β₀ + β₁(G) + β₂(YP) + β₃(WP) +
+      β₄(TECH) + β₅(LIT) + β₆(INT) + β₇(M) + ε                       [Eq. 3]
+
+  Interpretation:
+    β₇: Direct effect of Learning Outcomes on Y (controlling strategies)
+    Reduction in β₄, β₅, β₆ from Eq. 2 → Eq. 3 indicates partial mediation.
+
+  Incremental model fit:
+    ΔR²(1→2): variance explained by adding strategy dimensions
+    ΔR²(2→3): additional variance explained by adding learning outcomes
+    Significance of ΔR² evaluated via F-test (ANOVA comparison of nested models)
+
+2. MODERATED MEDIATION MODEL (PROCESS Macro, Model 58)
+================================================================================
+
+Reference:
+  Hayes, A. F. (2022). Introduction to Mediation, Moderation, and Conditional
+  Process Analysis (3rd ed.). Guilford Press.
+  PROCESS macro: https://processmacro.org
+
+Model 58 Specification:
+  - Moderator W (Educational Stage) simultaneously moderates both:
+    (a) Path a: X → M  (strategy predicts learning outcomes)
+    (b) Path b: M → Y  (learning outcomes predict cultural participation)
+  - Three separate analyses conducted, one per teaching strategy dimension (X):
+    Run 1: X = INT (Interest & Creativity), mean-centered
+    Run 2: X = LIT (Musical Literacy), mean-centered
+    Run 3: X = TECH (Technical Proficiency), mean-centered
+
+--- Equation 1: Predicting Mediator (M) ---
+
+  M = i_M + a₁·X + a₂·W + a₃·(X×W) + e_M                             [Eq. 4]
+
+  where:
+    a₁ = main effect of X on M (unstandardized)
+    a₂ = main effect of W on M
+    a₃ = coefficient of interaction term X×W
+         → Significance of a₃ tests H3:
+           "Does educational stage moderate path a (strategy → outcomes)?"
+
+--- Equation 2: Predicting Dependent Variable (Y) ---
+
+  Y = i_Y + c'·X + b₁·M + b₂·W + b₃·(M×W) + e_Y                     [Eq. 5]
+
+  where:
+    c' = direct effect of X on Y (controlling M and W)
+    b₁ = main effect of M on Y
+    b₂ = main effect of W on Y
+    b₃ = coefficient of interaction term M×W
+         → Significance of b₃ tests H4:
+           "Does educational stage moderate path b (outcomes → behavior)?"
+
+--- Conditional Indirect Effects ---
+
+  Because both path a and path b are moderated by W, the indirect effect
+  (X → M → Y) is a function of W:
+
+  Indirect Effect(W) = (a₁ + a₃·W) × (b₁ + b₃·W)                    [Eq. 6]
+
+  Conditional indirect effects are computed at four specific values of W:
+    W = 1 (Primary school)
+    W = 2 (Junior high school)
+    W = 3 (Senior high school)
+    W = 4 (University)
+
+  95% bias-corrected bootstrap confidence intervals (5000 resamples) are
+  used to determine significance. An effect is significant if the 95% CI
+  excludes zero.
+
+--- Index of Moderated Mediation ---
+
+  The overall test of moderated mediation (H5) uses the Index of Moderated
+  Mediation (IMM):
+
+  IMM = a₁·b₃ + a₃·b₁                                                 [Eq. 7]
+
+  If the 95% bootstrap CI of IMM excludes zero, a significant moderated
+  mediation effect exists.
+
+  Interpretation:
+    IMM > 0 (with CI excluding 0): indirect effect increases with W
+    IMM < 0 (with CI excluding 0): indirect effect decreases with W
+
+3. MEASUREMENT MODEL FORMULAE (CFA)
+================================================================================
+
+--- Confirmatory Factor Analysis Fit Indices and Criteria ---
+
+  Index   | Formula Description                        | Acceptable Threshold
+  --------|--------------------------------------------|-----------------------
+  χ²/df   | Chi-square divided by degrees of freedom   | < 3.0
+  RMSEA   | Root Mean Square Error of Approximation    | < 0.08 (good: < 0.06)
+  CFI     | Comparative Fit Index                      | > 0.90 (good: > 0.95)
+  TLI     | Tucker–Lewis Index                         | > 0.90 (good: > 0.95)
+  SRMR    | Standardized Root Mean Square Residual     | < 0.08
+
+--- Convergent Validity: Average Variance Extracted (AVE) ---
+
+  AVE = Σ(λᵢ²) / [Σ(λᵢ²) + Σ(δᵢ)]                                   [Eq. 8]
+
+  where λᵢ = standardized factor loading for indicator i,
+        δᵢ = 1 - λᵢ² = measurement error variance for indicator i
+  Criterion: AVE > 0.50
+
+--- Composite Reliability (CR) ---
+
+  CR = (Σλᵢ)² / [(Σλᵢ)² + Σ(1 - λᵢ²)]                               [Eq. 9]
+
+  Criterion: CR > 0.70
+
+--- Discriminant Validity: Fornell-Larcker Criterion ---
+
+  √AVEᵢ > rᵢⱼ  for all i ≠ j                                          [Eq. 10]
+
+  where rᵢⱼ = estimated correlation between latent variables i and j
+  The square root of each construct's AVE (diagonal) should exceed all
+  inter-construct correlations in the same row and column.
+
+--- Discriminant Validity: HTMT Ratio ---
+
+  HTMT = [Mean of inter-construct correlations (heterotrait-heteromethod)] /
+         [√(Mean within-construct correlations × Mean within-construct correlations)]
+
+  Criterion: HTMT < 0.85 (strict) or < 0.90 (lenient)
+  Result: all HTMT values ranged from 0.22 to 0.61 (well below 0.85)
+
+4. ITEM ANALYSIS FORMULAE (Pre-test, N=120)
+================================================================================
+
+--- Critical Ratio (CR) — Extreme Group Comparison Method ---
+
+  CR = (M_high - M_low) / √[(SD_high² / n_high) + (SD_low² / n_low)]  [Eq. 11]
+
+  where:
+    M_high, SD_high = mean and SD of top 27% scorers on subscale total
+    M_low,  SD_low  = mean and SD of bottom 27% scorers on subscale total
+  Criterion: CR > 3.0 (p < 0.05), indicating good discriminative power.
+
+--- Corrected Item-Total Correlation (r_it) ---
+
+  r_it = Pearson correlation between item score and subscale total score,
+         with the item itself excluded from the total (corrected for overlap)
+  Criterion: r_it > 0.40 (good: > 0.55)
+
+5. CONTENT VALIDITY INDEX (CVI) FORMULAE
+================================================================================
+
+--- Item-level Content Validity Index (I-CVI) ---
+
+  I-CVI = (Number of experts rating item as "relevant" [3 or 4]) /
+           (Total number of experts)                                    [Eq. 12]
+
+  Criterion: I-CVI ≥ 0.78
+
+--- Scale-level Content Validity Index — Average Method (S-CVI/Ave) ---
+
+  S-CVI/Ave = Mean of all I-CVI values across all items                [Eq. 13]
+
+  Criterion: S-CVI/Ave ≥ 0.90 (excellent)
+
+6. BOOTSTRAP PROCEDURE
+================================================================================
+
+  Method:      Bias-corrected accelerated (BCa) bootstrap
+  Resamples:   5,000
+  CI:          95% (two-tailed)
+  Software:    PROCESS macro for R (Hayes, 2022), using model = 58
+  Seed:        set.seed(2025) for reproducibility
+
+================================================================================
+END OF STATISTICAL FORMULAE AND MODEL SPECIFICATIONS
+================================================================================

@@ -1,0 +1,144 @@
+================================================================================
+DATA COLLECTION PROTOCOL
+Study: Influence Mechanism of Piano Teaching Strategies on Students' Learning
+       Outcomes and Cultural Participation Based on Different Educational Stages
+================================================================================
+
+1. STUDY OVERVIEW
+-----------------
+This study employed a cross-sectional questionnaire survey design to investigate
+the relationships among piano teaching strategies (independent variable), learning
+outcomes (mediating variable), and cultural participation behavior (dependent
+variable), with educational stage as a moderating variable.
+
+2. ETHICAL APPROVAL AND INFORMED CONSENT
+-----------------------------------------
+- The study protocol and instruments were reviewed and approved by the
+  institutional review board / ethics committee of the affiliated institution
+  prior to data collection.
+- Informed consent was obtained from all participants prior to their completion
+  of the questionnaire. For participants under age 18 (primary and junior high
+  school students), parental/guardian consent was obtained via a consent form
+  distributed through partner schools.
+- Participation was fully voluntary. Participants were informed of their right
+  to withdraw at any time without consequence.
+- All data were collected anonymously; no personally identifying information
+  was recorded.
+
+3. SAMPLING STRATEGY
+---------------------
+Design:       Combined convenience sampling and snowball sampling.
+Geographic coverage:
+  - Eastern China: Jiangsu Province, Zhejiang Province
+  - Central China: Hubei Province, Henan Province
+  - Southern China: Guangdong Province
+  - Total: 8 cities across 5 provinces
+Target population:
+  - Students currently enrolled in or recently completed piano instruction
+  - Spanning four educational levels: Primary (Grades 1–6), Junior High
+    (Grades 7–9), Senior High (Grades 10–12), and University (undergraduate)
+Participating institutions:
+  - 12 public primary and secondary schools
+  - 8 private art/music training centers
+  - 4 specialized higher art institutions
+  - Public art education departments of 3 comprehensive universities
+
+4. DATA COLLECTION PERIOD
+--------------------------
+Formal survey:  September 2025 to November 2025 (approximately 10 weeks)
+Pre-test:       Conducted prior to formal survey (August 2025, N=120; entirely
+                separate sample from the formal survey N=423)
+
+5. ADMINISTRATION MODES
+------------------------
+Online administration:
+  - Platform: Wenjuanxing (https://www.wjx.cn), a widely used, secure survey
+    platform in China, equivalent to Qualtrics.
+  - Distribution channels:
+    (a) Push notifications via local music teacher associations
+    (b) Piano education online communities and WeChat groups
+    (c) University music club networks and social media platforms
+
+Offline administration:
+  - Conducted with assistance of local music teachers, music research groups,
+    and public art educators within partner institutions.
+  - Questionnaires were distributed and collected in centralized group settings
+    (e.g., classroom or studio) after regular scheduled lessons or classes.
+  - Completed paper questionnaires were manually entered into digital format
+    by research assistants; double-entry verification was applied to a random
+    20% subsample to detect data entry errors.
+
+6. RESPONSE TIME REQUIREMENT
+------------------------------
+A minimum response time of 5 minutes was enforced for online submissions.
+Questionnaires completed in fewer than 5 minutes were automatically excluded
+as likely speed-responses lacking genuine engagement.
+
+7. QUALITY CONTROL PROCEDURES
+-------------------------------
+Step 1 — Attention-Check Filtering:
+  Two embedded attention-check questions (ACQ1, ACQ2) were included in the
+  questionnaire. Participants who responded incorrectly to either item were
+  flagged for exclusion.
+
+Step 2 — Speed Threshold Filtering:
+  Online submissions with total completion time below 5 minutes were excluded.
+
+Step 3 — Manual Screening:
+  All returned questionnaires (online and offline) were manually reviewed for:
+  (a) Straight-lining: invariant responses across all items (e.g., all 3s or
+      all 5s throughout the entire questionnaire)
+  (b) Patterned responses: responses following a visually obvious zigzag or
+      alternating pattern (e.g., 1-2-1-2-1-2 or 1-3-5-1-3-5)
+  (c) Logical inconsistencies: internally contradictory responses
+      (e.g., reporting 0 years of piano learning but responding to detailed
+      teaching practice items with extreme confidence)
+
+8. EXCLUSION SUMMARY
+---------------------
+Total questionnaires returned:        468
+Excluded — failed attention checks:    ~18
+Excluded — speed threshold (<5 min):   ~14
+Excluded — straight-lining/patterned:  ~13
+Final valid sample:                    423
+Valid response rate:                  90.4%
+
+9. INDEPENDENCE OF PRE-TEST AND FORMAL SURVEY SAMPLES
+-------------------------------------------------------
+The pre-test sample (N=120) was entirely independent of the formal survey sample
+(N=423). No individual participated in both phases. This separation was
+intentional to prevent model overfitting and to ensure independent replication
+of the scale structure (EFA in pre-test; CFA in formal survey).
+
+10. DATA STORAGE AND ANONYMIZATION
+------------------------------------
+- All data files are stored on an encrypted, password-protected institutional
+  server accessible only to the research team.
+- No personally identifying information (names, phone numbers, email addresses)
+  was collected or retained.
+- Participants were assigned anonymous sequential IDs (P001–P423) for all
+  analytical purposes.
+- Raw data files and processed data files are retained for a minimum of 5 years
+  following publication, in accordance with institutional data management policy.
+
+11. TRANSLATION PROTOCOL FOR SCALES
+--------------------------------------
+The original questionnaire was developed and administered in Chinese (Mandarin).
+For international publication, the following standardized cross-cultural
+translation procedure was followed:
+
+  Step 1: Two bilingual researchers in music education independently translated
+          all scale items from Chinese to English (forward translation).
+  Step 2: A third bilingual researcher (not previously exposed to the original
+          Chinese items) independently back-translated the English version into
+          Chinese.
+  Step 3: The research team compared the back-translated Chinese version with
+          the original Chinese items, discussing and resolving any semantic
+          discrepancies through consensus.
+  Step 4: Two native English-speaking piano education experts reviewed the final
+          English version for naturalness, accuracy, and cultural appropriateness.
+  Step 5: Final English version approved by all team members.
+
+================================================================================
+END OF DATA COLLECTION PROTOCOL
+================================================================================
