@@ -1,0 +1,61 @@
+
+GET DATA
+ /TYPE=TXT
+ /FILE='pretest_120_SYNTHETIC.csv'
+ /ENCODING='UTF8'
+ /DELCASE=LINE /DELIMITERS="," /QUALIFIER='"'
+ /ARRANGEMENT=DELIMITED /FIRSTCASE=2 /IMPORTCASE=ALL
+ /VARIABLES=
+ record_id A32
+ data_origin A32
+ stage F4.0
+ gender F4.0
+ years_piano F4.0
+ years_bin F4.0
+ practice_hours F6.2
+ practice_bin F4.0
+ T1 F4.0
+ T2 F4.0
+ T3 F4.0
+ T4 F4.0
+ L1 F4.0
+ L2 F4.0
+ L3 F4.0
+ L4 F4.0
+ C1 F4.0
+ C2 F4.0
+ C3 F4.0
+ C4 F4.0
+ CS1 F4.0
+ CS2 F4.0
+ CS3 F4.0
+ AE1 F4.0
+ AE2 F4.0
+ AE3 F4.0
+ AE4 F4.0
+ CP_CON1 F4.0
+ CP_CON2 F4.0
+ CP_CON3 F4.0
+ CP_ATT1 F4.0
+ CP_ATT2 F4.0
+ CP_ATT3 F4.0
+ CP_CRE1 F4.0
+ CP_CRE2 F4.0
+ CP_CRE3 F4.0.
+EXECUTE.
+* Reliability and corrected item-total statistics for each scale.
+RELIABILITY /VARIABLES=T1 T2 T3 T4 /SCALE('Technical') ALL /MODEL=ALPHA /STATISTICS=DESCRIPTIVE SCALE CORR.
+RELIABILITY /VARIABLES=L1 L2 L3 L4 /SCALE('Literacy') ALL /MODEL=ALPHA /STATISTICS=DESCRIPTIVE SCALE CORR.
+RELIABILITY /VARIABLES=C1 C2 C3 C4 /SCALE('Creativity') ALL /MODEL=ALPHA /STATISTICS=DESCRIPTIVE SCALE CORR.
+* Principal axis factoring; 3 factors; varimax; KMO and Bartlett in output.
+FACTOR
+ /VARIABLES T1 T2 T3 T4 L1 L2 L3 L4 C1 C2 C3 C4
+ /MISSING LISTWISE
+ /ANALYSIS T1 T2 T3 T4 L1 L2 L3 L4 C1 C2 C3 C4
+ /PRINT INITIAL EXTRACTION KMO ROTATION
+ /FORMAT SORT BLANK(.20)
+ /CRITERIA FACTORS(3) ITERATE(100)
+ /EXTRACTION PAF
+ /ROTATION VARIMAX.
+* Python script analyze_pretest.py additionally executes group-based 27% extreme-group CR tests,
+* Bartlett exact calculations and permutation-style parallel analysis.
